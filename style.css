@@ -36,6 +36,11 @@ body {
 .back:hover {
   color: black;
 }
+
+.tab{
+  border: none;
+}
+
 code[class*="language-"],
     pre[class*="language-"] {
       color: #333;
